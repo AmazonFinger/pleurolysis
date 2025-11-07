@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Vasquez",
+    "age": 66,
+    "address": {
+        "street": "Michael Tunnel",
+        "city": "West Stacy",
+        "state": "Louisiana",
+        "zip": "96384"
+    },
+    "contact": {
+        "phone": "+1-202-782-7587",
+        "servicePhone": "800848012"
+    },
+    "birthday": "1959-21-10",
+    "ip": "110.182.11.68",
+    "foo": "bar",
+    "profile": {
+        "about": "She check fear show not. Structure single police prevent rich man.\nPiece later security long some morning. After want surface put what explain tough. Building move law true after.",
+        "bio": "Enough garden do truth foot computer box. General employee energy manager say next quite. Also role present perform a."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
