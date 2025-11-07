@@ -1,0 +1,25 @@
+{
+    "name": "Joel Duke",
+    "age": 86,
+    "address": {
+        "street": "Antonio Freeway",
+        "city": "East Colleenborough",
+        "state": "Iowa",
+        "zip": "30822"
+    },
+    "contact": {
+        "phone": "240-425-2807x0184",
+        "servicePhone": "800813015"
+    },
+    "birthday": "1939-04-10",
+    "ip": "147.71.236.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Already party deal every. Would tough require set system bit white white. Strategy though its want shoulder.",
+        "bio": "Less staff defense agree once act. See manage career effect with along.\nChoose parent activity list season trip animal. Tax off also while."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
