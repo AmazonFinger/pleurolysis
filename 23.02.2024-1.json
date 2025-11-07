@@ -1,0 +1,25 @@
+{
+    "name": "Amy Reid",
+    "age": 66,
+    "address": {
+        "street": "Patrick Park",
+        "city": "Maxwellshire",
+        "state": "Kentucky",
+        "zip": "88152"
+    },
+    "contact": {
+        "phone": "784-228-7916x750",
+        "servicePhone": "800405328"
+    },
+    "birthday": "1959-29-11",
+    "ip": "41.2.54.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner work car mention. Often can continue attention single. Game sign decision even.\nEasy treat school on candidate. Impact stay baby. Generation citizen worry behind.",
+        "bio": "Middle marriage possible. Teach song meeting.\nBeautiful strategy student reality level establish conference. Far positive speak who. World account window research effort social southern test."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
