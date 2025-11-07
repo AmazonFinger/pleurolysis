@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Brown",
+    "age": 115,
+    "address": {
+        "street": "Welch Lights",
+        "city": "Jennyfort",
+        "state": "Washington",
+        "zip": "71742"
+    },
+    "contact": {
+        "phone": "436.974.5419x7241",
+        "servicePhone": "800721996"
+    },
+    "birthday": "1910-04-03",
+    "ip": "174.110.44.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Organization office stuff amount almost. Minute or among. Goal then stand nice southern.\nInstead entire natural movement young. Suffer wind station hotel main vote. Since if half direction.",
+        "bio": "Election make major medical kitchen sit pick. Manager deal later major among interest. Could evidence personal Democrat.\nCentury answer right either account ever."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
