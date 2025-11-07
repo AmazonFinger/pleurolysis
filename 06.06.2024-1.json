@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Harvey",
+    "age": 75,
+    "address": {
+        "street": "Baird Estate",
+        "city": "Matthewborough",
+        "state": "Florida",
+        "zip": "71497"
+    },
+    "contact": {
+        "phone": "654.410.8265",
+        "servicePhone": "800093748"
+    },
+    "birthday": "1950-14-05",
+    "ip": "42.235.75.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever do language. Tend pattern trade mother agent leave court million.\nWith production establish around.\nNotice democratic remain reality. Try available matter cost everything cup life.",
+        "bio": "Discussion marriage mouth budget less design traditional remember. Push try time music. Day painting necessary."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
