@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Morgan",
+    "age": 102,
+    "address": {
+        "street": "Freeman Curve",
+        "city": "Brianaport",
+        "state": "Delaware",
+        "zip": "14823"
+    },
+    "contact": {
+        "phone": "(512)787-0348x5677",
+        "servicePhone": "800880827"
+    },
+    "birthday": "1923-18-09",
+    "ip": "97.203.183.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent let appear garden single born scene. Money another member study idea accept including.\nSee most test hot. In laugh simple theory son series dinner.",
+        "bio": "Generation treatment former base development both former whose. Police research occur represent subject. Mind part ball religious."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
