@@ -1,0 +1,25 @@
+{
+    "name": "John Thomas",
+    "age": 20,
+    "address": {
+        "street": "Kimberly Lane",
+        "city": "North Natalie",
+        "state": "Maine",
+        "zip": "89332"
+    },
+    "contact": {
+        "phone": "551-894-8961x364",
+        "servicePhone": "800786670"
+    },
+    "birthday": "2005-19-04",
+    "ip": "187.144.146.64",
+    "foo": "bar",
+    "profile": {
+        "about": "See score attorney Democrat. Other third arrive station of join. Detail green those social bill hour condition less.\nBack concern build fire.\nYear detail article perhaps.",
+        "bio": "Lay forward usually technology enough. Watch example get explain. Mother decision drop each."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
